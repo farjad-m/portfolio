@@ -5,19 +5,58 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Farjad Mahmud | Cyber Security Analyst</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+        content="Cyber security analyst working across SOC operations, GRC, and security automation. Delivered ISO 27001:2022 certification end-to-end, runs enterprise phishing simulation programs, and builds self-hosted lab infrastructure.">
+    <meta name="author" content="Farjad Mahmud">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Farjad Mahmud — Cyber Security Analyst">
+    <meta property="og:description"
+        content="SOC operations, GRC, and security automation. ISO 27001:2022 certification delivered end-to-end, enterprise phishing simulation, and self-hosted lab infrastructure.">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f7f6">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1413">
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1413'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='monospace' font-size='27' font-weight='600' fill='%2353c2b3'%3Efm%3C/text%3E%3C/svg%3E">
+    <script>
+        (function () {
+            var theme = null;
+            try { theme = localStorage.getItem('theme'); } catch (e) { }
+            if (theme !== 'dark' && theme !== 'light') {
+                theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            }
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Farjad Mahmud",
+        "jobTitle": "Cyber Security Analyst",
+        "email": "mailto:mahmudfarjad@gmail.com",
+        "alumniOf": "University of Technology Sydney",
+        "sameAs": [
+            "https://www.linkedin.com/in/farjadmahmud/",
+            "https://github.com/farjad-m"
+        ]
+    }
+    </script>
 </head>
 
 <body>
 
-    <main class="container">
-        <div class="header-actions">
-            <button id="theme-toggle" aria-label="Toggle Dark Mode">
-                <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <div class="container">
+        <header class="top-bar reveal" style="--i: 0">
+            <span class="monogram">fm<span class="monogram-dot">.</span></span>
+            <button id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+                <svg class="sun-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"
+                    width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="5"></circle>
                     <line x1="12" y1="1" x2="12" y2="3"></line>
                     <line x1="12" y1="21" x2="12" y2="23"></line>
@@ -28,98 +67,140 @@
                     <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
                     <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
                 </svg>
-                <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg class="moon-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"
+                    width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                 </svg>
             </button>
-        </div>
-
-        <header class="hero">
-            <h1>Farjad Mahmud</h1>
-            <p class="subtitle">Cyber Security Analyst</p>
-            <p class="bio">
-                Cyber security professional with hands-on SOC experience and end-to-end GRC certification delivery. 
-                Bachelor of Cyber Security (Distinction Average) from the University of Technology Sydney. 
-                Combines security operations, threat analysis, and automated workflows to strengthen organizational security posture.
-            </p>
         </header>
 
-        <section id="projects">
-            <h2>Selected Projects</h2>
-
-            <div class="project-item">
-                <div class="project-header">
-                    <h3>ISO 27001 ISMS Implementation</h3>
-                    <span class="arrow">↗</span>
-                </div>
-                <p class="project-desc">
-                    Led end-to-end ISMS implementation across 25+ employees, authoring 25+ security policies. 
-                    Redesigned the corporate risk matrix and successfully achieved ISO 27001:2022 certification.
+        <main>
+            <section class="hero reveal" style="--i: 1">
+                <p class="kicker">Cyber Security Analyst</p>
+                <h1>Farjad Mahmud</h1>
+                <p class="bio">
+                    Cyber security professional with hands-on SOC experience and end-to-end GRC certification
+                    delivery. Bachelor of Cyber Security (Distinction Average) from the University of Technology
+                    Sydney. Combines security operations, threat analysis, and automated workflows to strengthen
+                    organizational security posture.
                 </p>
-            </div>
+            </section>
 
-            <div class="project-item">
-                <div class="project-header">
-                    <h3>Enterprise Phishing Simulation</h3>
-                    <span class="arrow">↗</span>
-                </div>
-                <p class="project-desc">
-                    Designed and executed an enterprise phishing simulation through Proofpoint against 300+ staff, 
-                    identifying vulnerabilities and informing the rollout of targeted security awareness training.
-                </p>
-            </div>
+            <section id="projects" class="section reveal" style="--i: 2">
+                <h2 class="section-label">Selected Projects</h2>
 
-            <div class="project-item">
-                <div class="project-header">
-                    <h3>Advanced Home Lab Network</h3>
-                    <span class="arrow">↗</span>
-                </div>
-                <p class="project-desc">
-                    Self-hosted Docker infrastructure on headless Debian. Deployed WireGuard-based Tailscale for zero-trust 
-                    remote access, Pi-hole for DNS filtering, and Ollama (Llama 3.1) for offline AI workflows.
-                </p>
-            </div>
-        </section>
+                <ul class="project-list">
+                    <li class="project">
+                        <h3>ISO 27001 ISMS Implementation</h3>
+                        <p class="project-desc">
+                            Led end-to-end ISMS implementation across 25+ employees, authoring 25+ security
+                            policies. Redesigned the corporate risk matrix and successfully achieved
+                            ISO 27001:2022 certification.
+                        </p>
+                        <ul class="tags" aria-label="Focus areas">
+                            <li>ISO 27001:2022</li>
+                            <li>Risk management</li>
+                            <li>Policy design</li>
+                        </ul>
+                    </li>
 
-        <section id="experience">
-            <h2>Work Experience</h2>
+                    <li class="project">
+                        <h3>Enterprise Phishing Simulation</h3>
+                        <p class="project-desc">
+                            Designed and executed an enterprise phishing simulation through Proofpoint against
+                            300+ staff, identifying vulnerabilities and informing the rollout of targeted
+                            security awareness training.
+                        </p>
+                        <ul class="tags" aria-label="Focus areas">
+                            <li>Proofpoint</li>
+                            <li>Phishing simulation</li>
+                            <li>Awareness training</li>
+                        </ul>
+                    </li>
 
-            <div class="experience-item">
-                <div class="role-company">
-                    <span class="role">Security & Automation Analyst</span>
-                    <span class="company">Lote Consulting</span>
-                </div>
-                <span class="date">Mar 2026 - Present</span>
-            </div>
+                    <li class="project">
+                        <h3>Advanced Home Lab Network</h3>
+                        <p class="project-desc">
+                            Self-hosted Docker infrastructure on headless Debian. Deployed WireGuard-based
+                            Tailscale for zero-trust remote access, Pi-hole for DNS filtering, and Ollama
+                            (Llama 3.1) for offline AI workflows.
+                        </p>
+                        <ul class="tags" aria-label="Stack">
+                            <li>Docker</li>
+                            <li>Debian</li>
+                            <li>Tailscale</li>
+                            <li>Pi-hole</li>
+                            <li>Ollama</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
 
-            <div class="experience-item">
-                <div class="role-company">
-                    <span class="role">IT Administrator</span>
-                    <span class="company">Lote Consulting</span>
-                </div>
-                <span class="date">Oct 2024 - Feb 2026</span>
-            </div>
+            <section id="experience" class="section reveal" style="--i: 3">
+                <h2 class="section-label">Experience</h2>
 
-            <div class="experience-item">
-                <div class="role-company">
-                    <span class="role">Information Security Analyst Intern</span>
-                    <span class="company">Australian Radio Network</span>
-                </div>
-                <span class="date">Oct 2024 - Mar 2025</span>
-            </div>
-        </section>
+                <ol class="experience-list">
+                    <li class="experience-item">
+                        <div class="role-company">
+                            <span class="role">Security &amp; Automation Analyst</span>
+                            <span class="company">Lote Consulting</span>
+                        </div>
+                        <span class="date">Mar 2026 – Present</span>
+                    </li>
 
-        <footer id="connect">
-            <h2>Connect</h2>
-            <p>Reach out at <a href="mailto:mahmudfarjad@gmail.com" class="email-link">mahmudfarjad@gmail.com</a>.</p>
+                    <li class="experience-item">
+                        <div class="role-company">
+                            <span class="role">IT Administrator</span>
+                            <span class="company">Lote Consulting</span>
+                        </div>
+                        <span class="date">Oct 2024 – Feb 2026</span>
+                    </li>
+
+                    <li class="experience-item">
+                        <div class="role-company">
+                            <span class="role">Information Security Analyst Intern</span>
+                            <span class="company">Australian Radio Network</span>
+                        </div>
+                        <span class="date">Oct 2024 – Mar 2025</span>
+                    </li>
+                </ol>
+            </section>
+        </main>
+
+        <footer id="connect" class="section reveal" style="--i: 4">
+            <h2 class="section-label">Connect</h2>
+
+            <p class="connect-line">
+                Reach out at
+                <a class="email-link" href="mailto:mahmudfarjad@gmail.com">mahmudfarjad@gmail.com</a>
+                <button class="copy-btn" type="button" data-email="mahmudfarjad@gmail.com"
+                    aria-label="Copy email address">
+                    <svg class="icon-copy" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"
+                        width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <svg class="icon-check" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"
+                        width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span class="copy-btn-label">Copy</span>
+                </button>
+            </p>
 
             <div class="social-links">
-                <a href="https://www.linkedin.com/in/farjadmahmud/">LinkedIn</a>
-                <a href="#">GitHub</a>
+                <a href="https://www.linkedin.com/in/farjadmahmud/" target="_blank" rel="noopener">LinkedIn<span
+                        class="ext-arrow" aria-hidden="true">↗</span></a>
+                <a href="https://github.com/farjad-m" target="_blank" rel="noopener">GitHub<span class="ext-arrow"
+                        aria-hidden="true">↗</span></a>
             </div>
+
+            <p class="colophon">© 2026 Farjad Mahmud</p>
         </footer>
-    </main>
+    </div>
 
     <script src="script.js"></script>
 </body>
